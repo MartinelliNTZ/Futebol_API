@@ -1,0 +1,1416 @@
+{
+  "get": "fixtures",
+  "parameters": {
+    "date": "2026-07-07"
+  },
+  "errors": [],
+  "results": 113,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "fixture": {
+        "id": 1570715,
+        "referee": "Adham Mohammad, Jordan",
+        "timezone": "UTC",
+        "date": "2026-07-07T00:00:00+00:00",
+        "timestamp": 1783382400,
+        "periods": {
+          "first": 1783382400,
+          "second": 1783386000
+        },
+        "venue": {
+          "id": 11534,
+          "name": "Lumen Field",
+          "city": "Seattle"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 5
+        }
+      },
+      "league": {
+        "id": 1,
+        "name": "World Cup",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/1.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Round of 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2384,
+          "name": "USA",
+          "logo": "https://media.api-sports.io/football/teams/2384.png",
+          "winner": false
+        },
+        "away": {
+          "id": 1,
+          "name": "Belgium",
+          "logo": "https://media.api-sports.io/football/teams/1.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 4
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 2
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 4
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1543593,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-07-07T12:00:00+00:00",
+        "timestamp": 1783425600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 0,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 1031,
+        "name": "Premier League",
+        "country": "Bhutan",
+        "logo": "https://media.api-sports.io/football/leagues/1031.png",
+        "flag": "https://media.api-sports.io/flags/bt.svg",
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 27725,
+          "name": "Drukpa",
+          "logo": "https://media.api-sports.io/football/teams/27725.png",
+          "winner": false
+        },
+        "away": {
+          "id": 5591,
+          "name": "Thimphu",
+          "logo": "https://media.api-sports.io/football/teams/5591.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1527633,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-07-07T14:30:00+00:00",
+        "timestamp": 1783434600,
+        "periods": {
+          "first": 1783434600,
+          "second": 1783438200
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 6
+        }
+      },
+      "league": {
+        "id": 569,
+        "name": "Premier League",
+        "country": "Kyrgyzstan",
+        "logo": "https://media.api-sports.io/football/leagues/569.png",
+        "flag": "https://media.api-sports.io/flags/kg.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 12238,
+          "name": "Kara-Balta",
+          "logo": "https://media.api-sports.io/football/teams/12238.png",
+          "winner": null
+        },
+        "away": {
+          "id": 18731,
+          "name": "Talant",
+          "logo": "https://media.api-sports.io/football/teams/18731.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1527636,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-07-07T14:30:00+00:00",
+        "timestamp": 1783434600,
+        "periods": {
+          "first": 1783434600,
+          "second": 1783438200
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 4
+        }
+      },
+      "league": {
+        "id": 569,
+        "name": "Premier League",
+        "country": "Kyrgyzstan",
+        "logo": "https://media.api-sports.io/football/leagues/569.png",
+        "flag": "https://media.api-sports.io/flags/kg.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 12240,
+          "name": "Neftchi",
+          "logo": "https://media.api-sports.io/football/teams/12240.png",
+          "winner": false
+        },
+        "away": {
+          "id": 21168,
+          "name": "OshMU Aldier",
+          "logo": "https://media.api-sports.io/football/teams/21168.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 2
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1527638,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-07-07T14:30:00+00:00",
+        "timestamp": 1783434600,
+        "periods": {
+          "first": 1783434600,
+          "second": 1783438200
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 569,
+        "name": "Premier League",
+        "country": "Kyrgyzstan",
+        "logo": "https://media.api-sports.io/football/leagues/569.png",
+        "flag": "https://media.api-sports.io/flags/kg.svg",
+        "season": 2026,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 27432,
+          "name": "Asia Talas",
+          "logo": "https://media.api-sports.io/football/teams/27432.png",
+          "winner": true
+        },
+        "away": {
+          "id": 12234,
+          "name": "Abdish-Ata",
+          "logo": "https://media.api-sports.io/football/teams/12234.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554361,
+        "referee": "K. Zabroda",
+        "timezone": "UTC",
+        "date": "2026-07-07T16:00:00+00:00",
+        "timestamp": 1783440000,
+        "periods": {
+          "first": 1783440000,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Football Academy Stadium",
+          "city": "Yerevan"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 3683,
+          "name": "Ararat-Armenia",
+          "logo": "https://media.api-sports.io/football/teams/3683.png",
+          "winner": null
+        },
+        "away": {
+          "id": 10124,
+          "name": "Riga",
+          "logo": "https://media.api-sports.io/football/teams/10124.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554366,
+        "referee": "I. O. Kristjansson",
+        "timezone": "UTC",
+        "date": "2026-07-07T16:00:00+00:00",
+        "timestamp": 1783440000,
+        "periods": {
+          "first": 1783440000,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": "Kaunas"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 2
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 3872,
+          "name": "Kauno Žalgiris",
+          "logo": "https://media.api-sports.io/football/teams/3872.png",
+          "winner": true
+        },
+        "away": {
+          "id": 14281,
+          "name": "Drita",
+          "logo": "https://media.api-sports.io/football/teams/14281.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554368,
+        "referee": "J. Goncalves",
+        "timezone": "UTC",
+        "date": "2026-07-07T16:00:00+00:00",
+        "timestamp": 1783440000,
+        "periods": {
+          "first": 1783440000,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Victoria Stadium",
+          "city": "Gibraltar"
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 667,
+          "name": "Lincoln Red Imps FC",
+          "logo": "https://media.api-sports.io/football/teams/667.png",
+          "winner": true
+        },
+        "away": {
+          "id": 3342,
+          "name": "Inter Club d'Escaldes",
+          "logo": "https://media.api-sports.io/football/teams/3342.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554371,
+        "referee": "P. Gryckiewicz",
+        "timezone": "UTC",
+        "date": "2026-07-07T16:00:00+00:00",
+        "timestamp": 1783440000,
+        "periods": {
+          "first": 1783440000,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Bank Respublika Arena",
+          "city": null
+        },
+        "status": {
+          "long": "Halftime",
+          "short": "HT",
+          "elapsed": 45,
+          "extra": 4
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 13976,
+          "name": "Sabah FA",
+          "logo": "https://media.api-sports.io/football/teams/13976.png",
+          "winner": null
+        },
+        "away": {
+          "id": 354,
+          "name": "The New Saints",
+          "logo": "https://media.api-sports.io/football/teams/354.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1576804,
+        "referee": "François Letexier, France",
+        "timezone": "UTC",
+        "date": "2026-07-07T16:00:00+00:00",
+        "timestamp": 1783440000,
+        "periods": {
+          "first": 1783440000,
+          "second": null
+        },
+        "venue": {
+          "id": 1898,
+          "name": "Mercedes-Benz Stadium",
+          "city": "Atlanta"
+        },
+        "status": {
+          "long": "First Half",
+          "short": "1H",
+          "elapsed": 45,
+          "extra": 3
+        }
+      },
+      "league": {
+        "id": 1,
+        "name": "World Cup",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/1.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Round of 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 26,
+          "name": "Argentina",
+          "logo": "https://media.api-sports.io/football/teams/26.png",
+          "winner": false
+        },
+        "away": {
+          "id": 32,
+          "name": "Egypt",
+          "logo": "https://media.api-sports.io/football/teams/32.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554373,
+        "referee": "K. Saglam",
+        "timezone": "UTC",
+        "date": "2026-07-07T17:00:00+00:00",
+        "timestamp": 1783443600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "National Arena Toshe Proeski",
+          "city": "Skopje"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 574,
+          "name": "Vardar Skopje",
+          "logo": "https://media.api-sports.io/football/teams/574.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1165,
+          "name": "KuPS",
+          "logo": "https://media.api-sports.io/football/teams/1165.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554772,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-07-07T17:00:00+00:00",
+        "timestamp": 1783443600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 667,
+        "name": "Friendlies Clubs",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/667.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Club Friendlies",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 3854,
+          "name": "Shelbourne",
+          "logo": "https://media.api-sports.io/football/teams/3854.png",
+          "winner": null
+        },
+        "away": {
+          "id": 247,
+          "name": "Celtic",
+          "logo": "https://media.api-sports.io/football/teams/247.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554410,
+        "referee": "I. Shumilov",
+        "timezone": "UTC",
+        "date": "2026-07-07T17:15:00+00:00",
+        "timestamp": 1783444500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Stade Achille Hammerel",
+          "city": "Luxembourg"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 848,
+        "name": "UEFA Europa Conference League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/848.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 2036,
+          "name": "UNA Strassen",
+          "logo": "https://media.api-sports.io/football/teams/2036.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2249,
+          "name": "La Fiorita",
+          "logo": "https://media.api-sports.io/football/teams/2249.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554364,
+        "referee": "B. Brand",
+        "timezone": "UTC",
+        "date": "2026-07-07T17:30:00+00:00",
+        "timestamp": 1783445400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Independence Ground",
+          "city": "Floriana"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 4625,
+          "name": "Floriana",
+          "logo": "https://media.api-sports.io/football/teams/4625.png",
+          "winner": null
+        },
+        "away": {
+          "id": 652,
+          "name": "Shamrock Rovers",
+          "logo": "https://media.api-sports.io/football/teams/652.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554389,
+        "referee": "I. Orlic",
+        "timezone": "UTC",
+        "date": "2026-07-07T18:00:00+00:00",
+        "timestamp": 1783447200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Elbasan Arena",
+          "city": "Elbasani"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 848,
+        "name": "UEFA Europa Conference League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/848.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 20406,
+          "name": "AF Elbasani",
+          "logo": "https://media.api-sports.io/football/teams/20406.png",
+          "winner": null
+        },
+        "away": {
+          "id": 388,
+          "name": "Bate Borisov",
+          "logo": "https://media.api-sports.io/football/teams/388.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554362,
+        "referee": "M. Turkmen",
+        "timezone": "UTC",
+        "date": "2026-07-07T18:30:00+00:00",
+        "timestamp": 1783449000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Gradski stadion Banja Luka",
+          "city": "Banja Luka"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 3364,
+          "name": "Borac Banja Luka",
+          "logo": "https://media.api-sports.io/football/teams/3364.png",
+          "winner": null
+        },
+        "away": {
+          "id": 646,
+          "name": "Levski Sofia",
+          "logo": "https://media.api-sports.io/football/teams/646.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554372,
+        "referee": "A. Gasparyan",
+        "timezone": "UTC",
+        "date": "2026-07-07T18:30:00+00:00",
+        "timestamp": 1783449000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "San Marino Stadium",
+          "city": "Serravalle"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 2260,
+          "name": "Tre Fiori",
+          "logo": "https://media.api-sports.io/football/teams/2260.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5354,
+          "name": "Larne",
+          "logo": "https://media.api-sports.io/football/teams/5354.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554367,
+        "referee": "D. Stary",
+        "timezone": "UTC",
+        "date": "2026-07-07T18:45:00+00:00",
+        "timestamp": 1783449900,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 701,
+          "name": "KI Klaksvik",
+          "logo": "https://media.api-sports.io/football/teams/701.png",
+          "winner": null
+        },
+        "away": {
+          "id": 15847,
+          "name": "Atert Bissen",
+          "logo": "https://media.api-sports.io/football/teams/15847.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1554374,
+        "referee": "R. Lissorgue",
+        "timezone": "UTC",
+        "date": "2026-07-07T19:00:00+00:00",
+        "timestamp": 1783450800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2,
+        "name": "UEFA Champions League",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/2.png",
+        "flag": null,
+        "season": 2026,
+        "round": "1st Qualifying Round",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 278,
+          "name": "Vikingur Reykjavik",
+          "logo": "https://media.api-sports.io/football/teams/278.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2402,
+          "name": "Gyori ETO FC",
+          "logo": "https://media.api-sports.io/football/teams/2402.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1576805,
+        "referee": "I. Barton",
+        "timezone": "UTC",
+        "date": "2026-07-07T20:00:00+00:00",
+        "timestamp": 1783454400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 19445,
+          "name": "BC Place",
+          "city": "Vancouver"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 1,
+        "name": "World Cup",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/1.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Round of 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 15,
+          "name": "Switzerland",
+          "logo": "https://media.api-sports.io/football/teams/15.png",
+          "winner": null
+        },
+        "away": {
+          "id": 8,
+          "name": "Colombia",
+          "logo": "https://media.api-sports.io/football/teams/8.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ],
+  "filtered_results": 20,
+  "original_results": 113
+}
