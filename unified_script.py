@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 import requests
-from apikey import API_KEY
+from ApiKeys import API_KEY
 from dict import (
     maiores_clubes_mundo,
     maiores_clubes_brasil,
@@ -575,7 +575,7 @@ import json
 from datetime import datetime, timedelta
 
 import requests
-from apikey import API_KEY
+from ApiKeys import API_KEY
 
 
 def _parse_date(date_str: str) -> str:

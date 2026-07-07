@@ -1,5 +1,5 @@
 import json
-from models import Fixture
+from FootbalModel import Fixture
 
 
 def load_fixtures_from_file(filepath: str) -> list[Fixture]:
